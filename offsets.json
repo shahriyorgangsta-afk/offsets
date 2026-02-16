@@ -1,4 +1,3 @@
 {
   inline uintptr_t Bandwidth = 0x6959E10;
 }
-}
